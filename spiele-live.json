@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-11-29T12:10:17.342981+00:00",
+  "updatedAt": "2026-11-29T13:10:07.362683+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 12,
@@ -8,16 +8,16 @@
     "u19": 4,
     "u17": 11,
     "u16": 14,
-    "u15": 10,
+    "u15": 12,
     "u14": 14,
     "u13": 8,
     "u12": 1,
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 38,
+    "homeGames": 39,
     "homeGamesWithPitch": 32,
-    "homeGamesWithoutPitch": 6
+    "homeGamesWithoutPitch": 7
   },
   "games": [
     {
@@ -329,7 +329,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "351900028",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-8472033de3a9d0bef1b5",
@@ -352,7 +353,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390013063",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-45b97f819424e5593187",
@@ -1506,6 +1508,29 @@
       "competitionType": "ME"
     },
     {
+      "id": "fd-900666191456c3854df2",
+      "teamId": "u15",
+      "externalTeamId": "02B1JLKKD4000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U15",
+      "date": "2027-03-20",
+      "time": "12:00",
+      "homeTeam": "Karlsruher SC",
+      "awayTeam": "VfR Heilbronn 96/18",
+      "locationType": "away",
+      "opponent": "Karlsruher SC",
+      "venue": "Karlsruher SC",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/karlsruher-sc-u15-vfr-heilbronn-96-18-i/-/spiel/031CQL1HAG000000VS5489BUVUR5FS5A",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390013087",
+      "competitionType": "ME"
+    },
+    {
       "id": "fd-4054130f7d1664c2cf09",
       "teamId": "sgv",
       "externalTeamId": "019S3IKKIO000000VV0AG80NVVK3URHB",
@@ -1690,6 +1715,29 @@
       "competitionType": "ME"
     },
     {
+      "id": "fd-6fe1ee5f04eb53020e09",
+      "teamId": "u15",
+      "externalTeamId": "02B1JLKKD4000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U15",
+      "date": "2027-04-03",
+      "time": "15:00",
+      "homeTeam": "VfR Heilbronn 96/18",
+      "awayTeam": "SG HD-Kirchheim",
+      "locationType": "home",
+      "opponent": "SG HD-Kirchheim",
+      "venue": "Frankenstadion",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "link_fehlt",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390013094",
+      "competitionType": "ME"
+    },
+    {
       "id": "fd-7dab2e584a6d56f29b77",
       "teamId": "u14",
       "externalTeamId": "02EKPGCJ60000000VS5489B2VU47K6LH",
@@ -1850,8 +1898,7 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "351900057",
-      "competitionType": "ME",
-      "retainedFromPreviousRun": true
+      "competitionType": "ME"
     },
     {
       "id": "fd-8d9d7fb900a8cc913a76",
@@ -2038,13 +2085,14 @@
     "Altbestand beibehalten: u13 2026-11-28 11:30 FC Unterföhring U12 - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: sgv 2026-11-28 14:00 SGV Heilbronn-Freiberg - 1. FC Kaiserslautern II",
     "Altbestand beibehalten: u14 2026-11-28 14:00 VfR Heilbronn 96/18 II - SG Sonnenhof Großaspach II",
+    "Altbestand beibehalten: u16 2026-11-29 10:30 Sport-Union Neckarsulm I - VfR Heilbronn 96/18 II",
+    "Altbestand beibehalten: u15 2026-11-29 11:00 VfR Heilbronn 96/18 - SGV Heilbronn-Freiberg Fußball",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: u14 2027-04-03 17:00 VfR Heilbronn 96/18 II - SV Allmersbach",
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
-    "Altbestand beibehalten: u16 2027-04-11 10:30 SV Heilbronn am Leinbach I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-18 10:30 VfR Heilbronn 96/18 II - SpVgg Satteldorf",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2027-04-25 15:30 SV Leonberg/Eltingen - VfR Heilbronn",
-    "Keine Platzinformation für 6 Heimspiele: u13 2026-12-06 10:30, u14 2027-01-23 15:30, vh 2027-03-14 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, sgv 2027-04-17 14:00"
+    "Keine Platzinformation für 7 Heimspiele: u13 2026-12-06 10:30, u14 2027-01-23 15:30, vh 2027-03-14 15:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, sgv 2027-04-17 14:00"
   ]
 }
