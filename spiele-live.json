@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-11-29T19:10:16.228697+00:00",
+  "updatedAt": "2026-11-29T20:10:03.656515+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 12,
@@ -425,7 +425,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390033066",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-c5198d67c0e5d014a392",
@@ -2090,6 +2091,7 @@
     "Altbestand beibehalten: u15 2026-11-29 11:00 VfR Heilbronn 96/18 - SGV Heilbronn-Freiberg Fußball",
     "Altbestand beibehalten: u17 2026-11-29 13:00 FV Löchgau - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: vh 2026-11-29 14:30 VfR Heilbronn - Sport-Union Neckarsulm",
+    "Altbestand beibehalten: u19 2026-11-29 17:30 VfR Heilbronn 96/18 - TSG 1862/09 Weinheim",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: u14 2027-04-03 17:00 VfR Heilbronn 96/18 II - SV Allmersbach",
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
