@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-11-29T16:10:20.135082+00:00",
+  "updatedAt": "2026-11-29T17:10:26.132750+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 12,
@@ -401,7 +401,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "350181156",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-3d25c6893e2760fbd8b3",
@@ -2062,13 +2063,12 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "350181247",
-      "competitionType": "ME",
-      "retainedFromPreviousRun": true
+      "competitionType": "ME"
     }
   ],
   "warnings": [
     "sgv: Detail-Link für 3 von 5 Heimspielen gefunden",
-    "vh: Detail-Link für 1 von 6 Heimspielen gefunden",
+    "vh: Detail-Link für 0 von 5 Heimspielen gefunden",
     "u17: Detail-Link für 1 von 4 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 1 Heimspielen gefunden",
     "u15: Detail-Link für 4 von 5 Heimspielen gefunden",
@@ -2089,12 +2089,12 @@
     "Altbestand beibehalten: u16 2026-11-29 10:30 Sport-Union Neckarsulm I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u15 2026-11-29 11:00 VfR Heilbronn 96/18 - SGV Heilbronn-Freiberg Fußball",
     "Altbestand beibehalten: u17 2026-11-29 13:00 FV Löchgau - VfR Heilbronn 96/18 I",
+    "Altbestand beibehalten: vh 2026-11-29 14:30 VfR Heilbronn - Sport-Union Neckarsulm",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: u14 2027-04-03 17:00 VfR Heilbronn 96/18 II - SV Allmersbach",
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-18 10:30 VfR Heilbronn 96/18 II - SpVgg Satteldorf",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
-    "Altbestand beibehalten: vh 2027-04-25 15:30 SV Leonberg/Eltingen - VfR Heilbronn",
     "Keine Platzinformation für 8 Heimspiele: u13 2026-12-06 10:30, u14 2027-01-23 15:30, vh 2027-03-14 15:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, sgv 2027-04-17 14:00, u17 2027-04-25 11:00"
   ]
 }
