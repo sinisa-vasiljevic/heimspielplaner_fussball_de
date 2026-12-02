@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-02T15:10:33.797094+00:00",
+  "updatedAt": "2026-12-02T16:10:04.152329+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 12,
@@ -1784,8 +1784,7 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "351891053",
-      "competitionType": "ME",
-      "retainedFromPreviousRun": true
+      "competitionType": "ME"
     },
     {
       "id": "fd-2b0c4216e6ab626ca7d6",
@@ -2258,7 +2257,7 @@
     "u17: Detail-Link für 1 von 4 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 1 Heimspielen gefunden",
     "u15: Detail-Link für 4 von 5 Heimspielen gefunden",
-    "u14: Detail-Link für 1 von 2 Heimspielen gefunden",
+    "u14: Detail-Link für 2 von 3 Heimspielen gefunden",
     "u13: Detail-Link für 5 von 6 Heimspielen gefunden",
     "Altbestand beibehalten: u13 2026-11-21 09:30 VfR Heilbronn 96/18 I - SSV Reutlingen 1905 Fußball",
     "Altbestand beibehalten: u15 2026-11-21 13:00 FC Esslingen - VfR Heilbronn 96/18",
@@ -2278,7 +2277,6 @@
     "Altbestand beibehalten: vh 2026-11-29 14:30 VfR Heilbronn - Sport-Union Neckarsulm",
     "Altbestand beibehalten: u19 2026-11-29 17:30 VfR Heilbronn 96/18 - TSG 1862/09 Weinheim",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
-    "Altbestand beibehalten: u14 2027-04-03 17:00 VfR Heilbronn 96/18 II - SV Allmersbach",
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-18 10:30 VfR Heilbronn 96/18 II - SpVgg Satteldorf",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
