@@ -1,11 +1,11 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-03T12:10:51.963286+00:00",
+  "updatedAt": "2026-12-03T13:10:36.514865+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 12,
     "vh": 12,
-    "u19": 12,
+    "u19": 16,
     "u17": 12,
     "u16": 13,
     "u15": 12,
@@ -15,9 +15,9 @@
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 44,
-    "homeGamesWithPitch": 34,
-    "homeGamesWithoutPitch": 10
+    "homeGames": 48,
+    "homeGamesWithPitch": 37,
+    "homeGamesWithoutPitch": 11
   },
   "games": [
     {
@@ -729,6 +729,29 @@
       "competitionType": "FS"
     },
     {
+      "id": "fd-32cb0641514e6bfbe421",
+      "teamId": "u19",
+      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
+      "club": "vfr",
+      "label": "U19",
+      "date": "2027-01-23",
+      "time": "13:00",
+      "homeTeam": "VfR Heilbronn 96/18",
+      "awayTeam": "Würzburger Fußballverein 04 U19-1",
+      "locationType": "home",
+      "opponent": "Würzburger Fußballverein 04 U19-1",
+      "venue": "Frankenstadion",
+      "pitch": "Kunstrasenplatz",
+      "surface": "kunstrasen",
+      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
+      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-wuerzburger-fussballverein-04-u19-1/-/spiel/032T2KC0RC000000VS5489BUVSA3K24A",
+      "detailStatus": "geladen",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390004066",
+      "competitionType": "FS"
+    },
+    {
       "id": "fd-9cda9d1f0840ec99d934",
       "teamId": "u14",
       "externalTeamId": "02EKPGCJ60000000VS5489B2VU47K6LH",
@@ -821,6 +844,29 @@
       "competitionType": "FS"
     },
     {
+      "id": "fd-177f427d4d7567eb41cd",
+      "teamId": "u19",
+      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
+      "club": "vfr",
+      "label": "U19",
+      "date": "2027-01-30",
+      "time": "17:00",
+      "homeTeam": "VfR Heilbronn 96/18",
+      "awayTeam": "FV Mosbach",
+      "locationType": "home",
+      "opponent": "FV Mosbach",
+      "venue": "Frankenstadion",
+      "pitch": "Kunstrasenplatz",
+      "surface": "kunstrasen",
+      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
+      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-fv-mosbach/-/spiel/032T2JPBHS000000VS5489BUVSA3K24A",
+      "detailStatus": "geladen",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390004064",
+      "competitionType": "FS"
+    },
+    {
       "id": "fd-55ad69c8279428252d2c",
       "teamId": "u15",
       "externalTeamId": "02B1JLKKD4000000VS5489B2VS0NK514",
@@ -887,6 +933,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390005200",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-5d4ed36061eb8fbf9b7f",
+      "teamId": "u19",
+      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
+      "club": "vfr",
+      "label": "U19",
+      "date": "2027-02-06",
+      "time": "15:30",
+      "homeTeam": "VfR Heilbronn 96/18",
+      "awayTeam": "SV Fellbach I",
+      "locationType": "home",
+      "opponent": "SV Fellbach I",
+      "venue": "Frankenstadion",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "link_fehlt",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390004065",
       "competitionType": "FS"
     },
     {
@@ -1117,6 +1186,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "510051444",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-8d48365a9617e31e4e14",
+      "teamId": "u19",
+      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
+      "club": "vfr",
+      "label": "U19",
+      "date": "2027-02-21",
+      "time": "13:00",
+      "homeTeam": "VfR Heilbronn 96/18",
+      "awayTeam": "FC Würzburger Kickers U19 LZ",
+      "locationType": "home",
+      "opponent": "FC Würzburger Kickers U19 LZ",
+      "venue": "Frankenstadion",
+      "pitch": "Kunstrasenplatz",
+      "surface": "kunstrasen",
+      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
+      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-fc-wuerzburger-kickers-u19-lz/-/spiel/032T2KN81C000000VS5489BUVSA3K24A",
+      "detailStatus": "geladen",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390004067",
       "competitionType": "FS"
     },
     {
@@ -2178,7 +2270,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390012036",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-d7459243cd274c61ea12",
@@ -2201,7 +2294,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390012042",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-005d2f6b73540224ed92",
@@ -2224,7 +2318,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390012046",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-9a37f67beb0075f4bcee",
@@ -2247,13 +2342,14 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390012054",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     }
   ],
   "warnings": [
     "sgv: Detail-Link für 3 von 5 Heimspielen gefunden",
     "vh: Detail-Link für 0 von 5 Heimspielen gefunden",
-    "u19: Detail-Link für 2 von 4 Heimspielen gefunden",
+    "u19: Detail-Link für 3 von 6 Heimspielen gefunden",
     "u17: Detail-Link für 1 von 4 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 1 Heimspielen gefunden",
     "u15: Detail-Link für 4 von 5 Heimspielen gefunden",
@@ -2280,6 +2376,10 @@
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-18 10:30 VfR Heilbronn 96/18 II - SpVgg Satteldorf",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
-    "Keine Platzinformation für 10 Heimspiele: u13 2026-12-06 10:30, u14 2027-01-23 15:30, vh 2027-03-14 15:00, u19 2027-03-14 16:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u19 2027-04-04 16:00, u17 2027-04-11 11:00, sgv 2027-04-17 14:00, u17 2027-04-25 11:00"
+    "Altbestand beibehalten: u19 2027-04-25 16:00 VfR Heilbronn 96/18 - Offenburger FV",
+    "Altbestand beibehalten: u19 2027-05-02 14:00 TuS Ergenzingen - VfR Heilbronn 96/18",
+    "Altbestand beibehalten: u19 2027-05-09 16:00 VfR Heilbronn 96/18 - SG Sonnenhof Großaspach",
+    "Altbestand beibehalten: u19 2027-05-16 14:00 TSG Balingen Fußball - VfR Heilbronn 96/18",
+    "Keine Platzinformation für 11 Heimspiele: u13 2026-12-06 10:30, u14 2027-01-23 15:30, u19 2027-02-06 15:30, vh 2027-03-14 15:00, u19 2027-03-14 16:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u19 2027-04-04 16:00, u17 2027-04-11 11:00, sgv 2027-04-17 14:00"
   ]
 }
