@@ -1,12 +1,12 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-04T15:10:27.052629+00:00",
+  "updatedAt": "2026-12-04T16:11:17.548983+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 12,
     "vh": 12,
     "u19": 16,
-    "u17": 12,
+    "u17": 13,
     "u16": 13,
     "u15": 12,
     "u14": 14,
@@ -15,8 +15,8 @@
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 48,
-    "homeGamesWithPitch": 37,
+    "homeGames": 49,
+    "homeGamesWithPitch": 38,
     "homeGamesWithoutPitch": 11
   },
   "games": [
@@ -795,6 +795,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550035044",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-2edaddfbe39c63eea93f",
+      "teamId": "u17",
+      "externalTeamId": "02EKPDV1FS000000VS5489B2VU47K6LH",
+      "club": "vfr",
+      "label": "U17",
+      "date": "2027-01-24",
+      "time": "16:30",
+      "homeTeam": "VfR Heilbronn 96/18 I",
+      "awayTeam": "FC Esslingen II",
+      "locationType": "home",
+      "opponent": "FC Esslingen II",
+      "venue": "Frankenstadion",
+      "pitch": "Kunstrasenplatz",
+      "surface": "kunstrasen",
+      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
+      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-i-fc-esslingen-ii/-/spiel/032TECNH30000000VS5489BTVV1E3JJR",
+      "detailStatus": "geladen",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550023774",
       "competitionType": "FS"
     },
     {
@@ -2224,7 +2247,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "350838095",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-8ef2aa3dc1d564321222",
@@ -2350,7 +2374,7 @@
     "sgv: Detail-Link für 3 von 5 Heimspielen gefunden",
     "vh: Detail-Link für 0 von 5 Heimspielen gefunden",
     "u19: Detail-Link für 3 von 6 Heimspielen gefunden",
-    "u17: Detail-Link für 1 von 4 Heimspielen gefunden",
+    "u17: Detail-Link für 2 von 4 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 1 Heimspielen gefunden",
     "u15: Detail-Link für 4 von 5 Heimspielen gefunden",
     "u14: Detail-Link für 2 von 3 Heimspielen gefunden",
@@ -2376,6 +2400,7 @@
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-18 10:30 VfR Heilbronn 96/18 II - SpVgg Satteldorf",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
+    "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
     "Altbestand beibehalten: u19 2027-04-25 16:00 VfR Heilbronn 96/18 - Offenburger FV",
     "Altbestand beibehalten: u19 2027-05-02 14:00 TuS Ergenzingen - VfR Heilbronn 96/18",
     "Altbestand beibehalten: u19 2027-05-09 16:00 VfR Heilbronn 96/18 - SG Sonnenhof Großaspach",
