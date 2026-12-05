@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-05T18:10:11.733667+00:00",
+  "updatedAt": "2026-12-05T19:10:30.765223+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 13,
@@ -521,7 +521,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550034823",
-      "competitionType": "FS"
+      "competitionType": "FS",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-f41018150b8a632d16a4",
@@ -585,7 +586,7 @@
       "pitch": "",
       "surface": "unbekannt",
       "venueDetail": "",
-      "detailUrl": "",
+      "detailUrl": "https://www.fussball.de/spiel/spvgg-cannstatt-iv-vfr-heilbronn-96-18-ii/-/spiel/032ADADUQO000000VS5489BTVU989P58",
       "detailStatus": "nicht_erforderlich",
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
@@ -2040,8 +2041,7 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "351891056",
-      "competitionType": "ME",
-      "retainedFromPreviousRun": true
+      "competitionType": "ME"
     },
     {
       "id": "fd-8ee9aff272a068f47c33",
@@ -2447,8 +2447,8 @@
     "Altbestand beibehalten: u16 2026-12-05 10:00 SV Stuttgarter Kickers U15 - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: sgv 2026-12-05 14:00 FC 08 Homburg - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u15 2026-12-05 14:30 VfR Heilbronn 96/18 - SV Sandhausen",
+    "Altbestand beibehalten: u14 2026-12-05 16:30 FV Löchgau II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
-    "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
     "Altbestand beibehalten: u19 2027-04-25 16:00 VfR Heilbronn 96/18 - Offenburger FV",
