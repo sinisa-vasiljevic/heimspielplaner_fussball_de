@@ -1,9 +1,9 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-05T15:10:25.175442+00:00",
+  "updatedAt": "2026-12-05T16:10:19.867292+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
-    "sgv": 12,
+    "sgv": 13,
     "vh": 12,
     "u19": 16,
     "u17": 13,
@@ -473,7 +473,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "490010164",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-9d48be74a31fb88e6bc0",
@@ -2203,6 +2204,29 @@
       "competitionType": "ME"
     },
     {
+      "id": "fd-14f018f11d797b94419b",
+      "teamId": "sgv",
+      "externalTeamId": "019S3IKKIO000000VV0AG80NVVK3URHB",
+      "club": "sgv",
+      "label": "Herren",
+      "date": "2027-04-24",
+      "time": "14:00",
+      "homeTeam": "SG Barockstadt Fulda-Lehnerz",
+      "awayTeam": "SGV Heilbronn-Freiberg",
+      "locationType": "away",
+      "opponent": "SG Barockstadt Fulda-Lehnerz",
+      "venue": "SG Barockstadt Fulda-Lehnerz",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "490010256",
+      "competitionType": "ME"
+    },
+    {
       "id": "fd-8cb1d220439d4764aada",
       "teamId": "u16",
       "externalTeamId": "02IGCLELL8000000VS5489B1VUG7QVAU",
@@ -2397,6 +2421,7 @@
     "Altbestand beibehalten: vh 2026-11-29 14:30 VfR Heilbronn - Sport-Union Neckarsulm",
     "Altbestand beibehalten: u19 2026-11-29 17:30 VfR Heilbronn 96/18 - TSG 1862/09 Weinheim",
     "Altbestand beibehalten: u16 2026-12-05 10:00 SV Stuttgarter Kickers U15 - VfR Heilbronn 96/18 II",
+    "Altbestand beibehalten: sgv 2026-12-05 14:00 FC 08 Homburg - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
