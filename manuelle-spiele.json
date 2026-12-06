@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-06T20:56:23.897Z",
+  "updatedAt": "2026-12-06T21:05:11.074Z",
   "source": "HEIMSPIELPLANER_MANUELL",
   "games": [
     {
@@ -19,23 +19,6 @@
       "locationType": "home",
       "createdAt": "2026-11-27T20:29:58.166Z",
       "updatedAt": "2026-11-28T08:54:53.603Z"
-    },
-    {
-      "id": "manual-1794815667159-yrnebk",
-      "teamId": "pt18",
-      "club": "vfr",
-      "label": "PT18",
-      "date": "2026-12-13",
-      "time": "11:00",
-      "opponent": "Stuttgarter Kickers",
-      "venue": "Frankenstadion",
-      "pitch": "Kunstrasenplatz",
-      "surface": "kunstrasen",
-      "source": "MANUELL",
-      "manualType": "Testspiel",
-      "locationType": "home",
-      "createdAt": "2026-11-16T07:54:27.159Z",
-      "updatedAt": "2026-11-17T10:44:33.811Z"
     }
   ]
 }
