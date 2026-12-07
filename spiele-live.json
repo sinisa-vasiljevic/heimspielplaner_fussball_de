@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-07T19:10:26.500687+00:00",
+  "updatedAt": "2026-12-07T20:11:48.323389+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 13,
@@ -1220,6 +1220,29 @@
       "competitionType": "FS"
     },
     {
+      "id": "fd-8d48365a9617e31e4e14",
+      "teamId": "u19",
+      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
+      "club": "vfr",
+      "label": "U19",
+      "date": "2027-02-21",
+      "time": "11:00",
+      "homeTeam": "VfR Heilbronn 96/18",
+      "awayTeam": "FC Würzburger Kickers U19 LZ",
+      "locationType": "home",
+      "opponent": "FC Würzburger Kickers U19 LZ",
+      "venue": "Frankenstadion",
+      "pitch": "Kunstrasenplatz",
+      "surface": "kunstrasen",
+      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
+      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-fc-wuerzburger-kickers-u19-lz/-/spiel/032T2KN81C000000VS5489BUVSA3K24A",
+      "detailStatus": "geladen",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "390004067",
+      "competitionType": "FS"
+    },
+    {
       "id": "fd-ff50dbbc94ce977c9f34",
       "teamId": "u15",
       "externalTeamId": "02B1JLKKD4000000VS5489B2VS0NK514",
@@ -1240,29 +1263,6 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "510051444",
-      "competitionType": "FS"
-    },
-    {
-      "id": "fd-8d48365a9617e31e4e14",
-      "teamId": "u19",
-      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
-      "club": "vfr",
-      "label": "U19",
-      "date": "2027-02-21",
-      "time": "13:00",
-      "homeTeam": "VfR Heilbronn 96/18",
-      "awayTeam": "FC Würzburger Kickers U19 LZ",
-      "locationType": "home",
-      "opponent": "FC Würzburger Kickers U19 LZ",
-      "venue": "Frankenstadion",
-      "pitch": "Kunstrasenplatz",
-      "surface": "kunstrasen",
-      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
-      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-fc-wuerzburger-kickers-u19-lz/-/spiel/032T2KN81C000000VS5489BUVSA3K24A",
-      "detailStatus": "geladen",
-      "source": "FUSSBALL.DE",
-      "status": "angesetzt",
-      "gameNo": "390004067",
       "competitionType": "FS"
     },
     {
