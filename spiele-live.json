@@ -1,10 +1,10 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-07T21:10:01.922414+00:00",
+  "updatedAt": "2026-12-07T22:10:20.354304+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 13,
-    "vh": 13,
+    "vh": 14,
     "u19": 16,
     "u17": 13,
     "u16": 13,
@@ -15,8 +15,8 @@
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 52,
-    "homeGamesWithPitch": 39,
+    "homeGames": 53,
+    "homeGamesWithPitch": 40,
     "homeGamesWithoutPitch": 13
   },
   "games": [
@@ -1266,6 +1266,29 @@
       "competitionType": "FS"
     },
     {
+      "id": "fd-bd78559724e46203e884",
+      "teamId": "vh",
+      "externalTeamId": "023SF66GL8000000VS548984VU2AAOK0",
+      "club": "vfr",
+      "label": "Herren",
+      "date": "2027-02-21",
+      "time": "14:00",
+      "homeTeam": "VfR Heilbronn",
+      "awayTeam": "Spvgg Besigheim",
+      "locationType": "home",
+      "opponent": "Spvgg Besigheim",
+      "venue": "Frankenstadion",
+      "pitch": "Kunstrasenplatz",
+      "surface": "kunstrasen",
+      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
+      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-spvgg-besigheim/-/spiel/032UFQGK7K000000VS5489BUVSA3K24A",
+      "detailStatus": "geladen",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550006413",
+      "competitionType": "FS"
+    },
+    {
       "id": "fd-bd4e877f4832cca51e6a",
       "teamId": "u17",
       "externalTeamId": "02EKPDV1FS000000VS5489B2VU47K6LH",
@@ -2440,7 +2463,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "350181253",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-005d2f6b73540224ed92",
@@ -2530,6 +2554,7 @@
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
     "Altbestand beibehalten: u19 2027-04-25 16:00 VfR Heilbronn 96/18 - Offenburger FV",
     "Altbestand beibehalten: u19 2027-05-02 14:00 TuS Ergenzingen - VfR Heilbronn 96/18",
+    "Altbestand beibehalten: vh 2027-05-02 15:00 VfR Heilbronn - FC Union Heilbronn",
     "Altbestand beibehalten: u19 2027-05-09 16:00 VfR Heilbronn 96/18 - SG Sonnenhof Großaspach",
     "Altbestand beibehalten: u19 2027-05-16 14:00 TSG Balingen Fußball - VfR Heilbronn 96/18",
     "Keine Platzinformation für 13 Heimspiele: u13 2026-12-06 10:30, u12 2026-12-13 10:30, u14 2027-01-23 15:30, u19 2027-02-06 15:30, vh 2027-03-14 15:00, u19 2027-03-14 16:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u19 2027-04-04 16:00, u17 2027-04-11 11:00"
