@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-11T20:10:25.140642+00:00",
+  "updatedAt": "2026-12-11T21:10:11.291632+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -10,14 +10,14 @@
     "u16": 13,
     "u15": 13,
     "u14": 15,
-    "u13": 8,
-    "u12": 2,
+    "u13": 7,
+    "u12": 1,
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 53,
-    "homeGamesWithPitch": 40,
-    "homeGamesWithoutPitch": 13
+    "homeGames": 51,
+    "homeGamesWithPitch": 39,
+    "homeGamesWithoutPitch": 12
   },
   "games": [
     {
@@ -619,52 +619,6 @@
       "gameNo": "350181167",
       "competitionType": "ME",
       "retainedFromPreviousRun": true
-    },
-    {
-      "id": "fd-b19cd65f1669cd5023bc",
-      "teamId": "u13",
-      "externalTeamId": "02B1JNESM0000000VS5489B2VS0NK514",
-      "club": "vfr",
-      "label": "U13",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "homeTeam": "VfR Heilbronn 96/18 I",
-      "awayTeam": "TSV Schmiden I",
-      "locationType": "home",
-      "opponent": "TSV Schmiden I",
-      "venue": "Frankenstadion",
-      "pitch": "Kunstrasenplatz",
-      "surface": "kunstrasen",
-      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
-      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-i-tsv-schmiden-i/-/spiel/032RCPVE88000000VS5489BUVT9QCK2K",
-      "detailStatus": "geladen",
-      "source": "FUSSBALL.DE",
-      "status": "angesetzt",
-      "gameNo": "550035073",
-      "competitionType": "FS"
-    },
-    {
-      "id": "fd-0dfa3e898a1759303238",
-      "teamId": "u12",
-      "externalTeamId": "02B1JNO7AO000000VS5489B2VS0NK514",
-      "club": "vfr",
-      "label": "U12",
-      "date": "2026-12-13",
-      "time": "10:30",
-      "homeTeam": "VfR Heilbronn 96/18 II",
-      "awayTeam": "TSG Heilbronn I",
-      "locationType": "home",
-      "opponent": "TSG Heilbronn I",
-      "venue": "Frankenstadion",
-      "pitch": "",
-      "surface": "unbekannt",
-      "venueDetail": "",
-      "detailUrl": "",
-      "detailStatus": "link_fehlt",
-      "source": "FUSSBALL.DE",
-      "status": "angesetzt",
-      "gameNo": "550032112",
-      "competitionType": "FS"
     },
     {
       "id": "fd-ccac63b93b752e6fe7e0",
@@ -2573,6 +2527,8 @@
     "Altbestand beibehalten: u12 2026-12-06 14:00 VfR Heilbronn 96/18 II - SGM TSV Erlenbach I",
     "Altbestand beibehalten: u14 2026-12-06 14:00 Spvgg Cannstatt IV - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2026-12-06 14:00 SV Germania Bietigheim - VfR Heilbronn",
+    "Abgesetztes Spiel entfernt: u13 2026-12-12 10:00 VfR Heilbronn 96/18 I - TSV Schmiden I",
+    "Abgesetztes Spiel entfernt: u12 2026-12-13 10:30 VfR Heilbronn 96/18 II - TSG Heilbronn I",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: sgv 2027-04-24 14:00 SG Barockstadt Fulda-Lehnerz - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
@@ -2582,6 +2538,6 @@
     "Altbestand beibehalten: vh 2027-05-02 15:00 VfR Heilbronn - FC Union Heilbronn",
     "Altbestand beibehalten: u19 2027-05-09 16:00 VfR Heilbronn 96/18 - SG Sonnenhof Großaspach",
     "Altbestand beibehalten: u19 2027-05-16 14:00 TSG Balingen Fußball - VfR Heilbronn 96/18",
-    "Keine Platzinformation für 13 Heimspiele: u13 2026-12-06 10:30, u12 2026-12-13 10:30, u14 2027-01-23 15:30, u19 2027-02-06 15:30, vh 2027-03-14 15:00, u19 2027-03-14 16:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u19 2027-04-04 16:00, u17 2027-04-11 11:00"
+    "Keine Platzinformation für 12 Heimspiele: u13 2026-12-06 10:30, u14 2027-01-23 15:30, u19 2027-02-06 15:30, vh 2027-03-14 15:00, u19 2027-03-14 16:00, u15 2027-04-03 15:00, u16 2027-04-04 10:30, u19 2027-04-04 16:00, u17 2027-04-11 11:00, sgv 2027-04-17 14:00"
   ]
 }
