@@ -1,9 +1,9 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-11T06:10:46.502162+00:00",
+  "updatedAt": "2026-12-11T07:10:50.700324+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
-    "sgv": 13,
+    "sgv": 14,
     "vh": 14,
     "u19": 16,
     "u17": 13,
@@ -780,6 +780,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390004066",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-fa009951425a7f9131b1",
+      "teamId": "sgv",
+      "externalTeamId": "019S3IKKIO000000VV0AG80NVVK3URHB",
+      "club": "sgv",
+      "label": "Herren",
+      "date": "2027-01-23",
+      "time": "14:00",
+      "homeTeam": "TSG Backnang",
+      "awayTeam": "SGV Heilbronn-Freiberg Fußball",
+      "locationType": "away",
+      "opponent": "TSG Backnang",
+      "venue": "TSG Backnang",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550006425",
       "competitionType": "FS"
     },
     {
@@ -2321,7 +2344,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "490010256",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-8cb1d220439d4764aada",
@@ -2550,6 +2574,7 @@
     "Altbestand beibehalten: u14 2026-12-06 14:00 Spvgg Cannstatt IV - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2026-12-06 14:00 SV Germania Bietigheim - VfR Heilbronn",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
+    "Altbestand beibehalten: sgv 2027-04-24 14:00 SG Barockstadt Fulda-Lehnerz - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
     "Altbestand beibehalten: u19 2027-04-25 16:00 VfR Heilbronn 96/18 - Offenburger FV",
