@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-12T13:10:12.787978+00:00",
+  "updatedAt": "2026-12-12T14:10:11.223379+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -10,13 +10,13 @@
     "u16": 13,
     "u15": 13,
     "u14": 15,
-    "u13": 7,
+    "u13": 6,
     "u12": 1,
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 51,
-    "homeGamesWithPitch": 39,
+    "homeGames": 50,
+    "homeGamesWithPitch": 38,
     "homeGamesWithoutPitch": 12
   },
   "games": [
@@ -643,29 +643,6 @@
       "gameNo": "520010176",
       "competitionType": "FS",
       "retainedFromPreviousRun": true
-    },
-    {
-      "id": "fd-1ff5855757a032664639",
-      "teamId": "u13",
-      "externalTeamId": "02B1JNESM0000000VS5489B2VS0NK514",
-      "club": "vfr",
-      "label": "U13",
-      "date": "2026-12-13",
-      "time": "15:30",
-      "homeTeam": "VfR Heilbronn 96/18 I",
-      "awayTeam": "FSV 08 Bietigheim-Bissingen I",
-      "locationType": "home",
-      "opponent": "FSV 08 Bietigheim-Bissingen I",
-      "venue": "Frankenstadion",
-      "pitch": "Kunstrasenplatz",
-      "surface": "kunstrasen",
-      "venueDetail": "Heilbronn Frankenstadion Kunstrasen",
-      "detailUrl": "https://www.fussball.de/spiel/vfr-heilbronn-96-18-i-fsv-08-bietigheim-bissingen-i/-/spiel/032Q30T5EK000000VS5489BTVSIO88SN",
-      "detailStatus": "geladen",
-      "source": "FUSSBALL.DE",
-      "status": "angesetzt",
-      "gameNo": "550035071",
-      "competitionType": "FS"
     },
     {
       "id": "fd-5c5b8b81b8b999bc9d83",
@@ -2528,6 +2505,7 @@
     "Altbestand beibehalten: u14 2026-12-06 14:00 Spvgg Cannstatt IV - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2026-12-06 14:00 SV Germania Bietigheim - VfR Heilbronn",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
+    "Abgesetztes Spiel entfernt: u13 2026-12-13 15:30 VfR Heilbronn 96/18 I - FSV 08 Bietigheim-Bissingen I",
     "Altbestand beibehalten: sgv 2027-04-24 14:00 SG Barockstadt Fulda-Lehnerz - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
