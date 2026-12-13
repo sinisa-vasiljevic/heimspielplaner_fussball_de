@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-13T21:10:04.033767+00:00",
+  "updatedAt": "2026-12-13T22:09:54.500038+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -9,7 +9,7 @@
     "u17": 13,
     "u16": 13,
     "u15": 13,
-    "u14": 15,
+    "u14": 16,
     "u13": 6,
     "u12": 1,
     "u11": 0
@@ -780,6 +780,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550035044",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-f1874b7ee613712409b2",
+      "teamId": "u14",
+      "externalTeamId": "02EKPGCJ60000000VS5489B2VU47K6LH",
+      "club": "vfr",
+      "label": "U14",
+      "date": "2027-01-24",
+      "time": "10:00",
+      "homeTeam": "SG Bad Wimpfen",
+      "awayTeam": "VfR Heilbronn 96/18 II",
+      "locationType": "away",
+      "opponent": "SG Bad Wimpfen",
+      "venue": "SG Bad Wimpfen",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/sg-bad-wimpfen-vfr-heilbronn-96-18-ii/-/spiel/0330D33DGG000000VS5489BUVVBS2TP8",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550031073",
       "competitionType": "FS"
     },
     {
@@ -2183,7 +2206,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "351891062",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-b59e3ac1a747eb940aa4",
@@ -2477,7 +2501,7 @@
     "u17: Detail-Link für 2 von 4 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 2 Heimspielen gefunden",
     "u15: Detail-Link für 3 von 4 Heimspielen gefunden",
-    "u14: Detail-Link für 2 von 4 Heimspielen gefunden",
+    "u14: Detail-Link für 2 von 3 Heimspielen gefunden",
     "Altbestand beibehalten: u13 2026-11-21 09:30 VfR Heilbronn 96/18 I - SSV Reutlingen 1905 Fußball",
     "Altbestand beibehalten: u15 2026-11-21 13:00 FC Esslingen - VfR Heilbronn 96/18",
     "Altbestand beibehalten: sgv 2026-11-21 14:00 KSV Hessen Kassel - SGV Heilbronn-Freiberg",
@@ -2504,6 +2528,7 @@
     "Altbestand beibehalten: u14 2026-12-06 14:00 Spvgg Cannstatt IV - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2026-12-06 14:00 SV Germania Bietigheim - VfR Heilbronn",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
+    "Altbestand beibehalten: u14 2027-04-17 15:30 VfR Heilbronn 96/18 II - VfR Aalen",
     "Altbestand beibehalten: sgv 2027-04-24 14:00 SG Barockstadt Fulda-Lehnerz - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
