@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-16T17:10:22.961058+00:00",
+  "updatedAt": "2026-12-16T18:10:32.331279+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -1519,29 +1519,6 @@
       "competitionType": "FS"
     },
     {
-      "id": "fd-27a160ea5b5185c4ab95",
-      "teamId": "u16",
-      "externalTeamId": "02IGCLELL8000000VS5489B1VUG7QVAU",
-      "club": "vfr",
-      "label": "U16",
-      "date": "2027-03-05",
-      "time": "19:00",
-      "homeTeam": "Gewinner aus Spiel 952000038 (PH)",
-      "awayTeam": "VfR Heilbronn 96/18 II",
-      "locationType": "away",
-      "opponent": "Gewinner aus Spiel 952000038 (PH)",
-      "venue": "Gewinner aus Spiel 952000038 (PH)",
-      "pitch": "",
-      "surface": "unbekannt",
-      "venueDetail": "",
-      "detailUrl": "",
-      "detailStatus": "nicht_erforderlich",
-      "source": "FUSSBALL.DE",
-      "status": "angesetzt",
-      "gameNo": "952000044",
-      "competitionType": "PO"
-    },
-    {
       "id": "fd-3f4712df04dec1b1cbbb",
       "teamId": "u14",
       "externalTeamId": "02EKPGCJ60000000VS5489B2VU47K6LH",
@@ -1632,6 +1609,29 @@
       "status": "angesetzt",
       "gameNo": "550032121",
       "competitionType": "FS"
+    },
+    {
+      "id": "fd-27a160ea5b5185c4ab95",
+      "teamId": "u16",
+      "externalTeamId": "02IGCLELL8000000VS5489B1VUG7QVAU",
+      "club": "vfr",
+      "label": "U16",
+      "date": "2027-03-07",
+      "time": "10:30",
+      "homeTeam": "SGM Hausen Unteres Zabergäu I",
+      "awayTeam": "VfR Heilbronn 96/18 II",
+      "locationType": "away",
+      "opponent": "SGM Hausen Unteres Zabergäu I",
+      "venue": "SGM Hausen Unteres Zabergäu I",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/sgm-hausen-unteres-zabergaeu-i-vfr-heilbronn-96-18-ii/-/spiel/032M1N3DHK000000VS5489BTVSIO88SN",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "952000044",
+      "competitionType": "PO"
     },
     {
       "id": "fd-c5accd48cf2936c8f198",
