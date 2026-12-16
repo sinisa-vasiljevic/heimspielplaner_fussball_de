@@ -1,23 +1,23 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-16T07:08:31.158010+00:00",
+  "updatedAt": "2026-12-16T08:10:23.750712+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
     "vh": 15,
     "u19": 16,
-    "u17": 13,
+    "u17": 14,
     "u16": 13,
     "u15": 14,
     "u14": 17,
     "u13": 6,
-    "u12": 1,
+    "u12": 3,
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 51,
+    "homeGames": 54,
     "homeGamesWithPitch": 44,
-    "homeGamesWithoutPitch": 7
+    "homeGamesWithoutPitch": 10
   },
   "games": [
     {
@@ -668,6 +668,29 @@
       "competitionType": "FS"
     },
     {
+      "id": "fd-2b1d482d5743559e21cf",
+      "teamId": "u17",
+      "externalTeamId": "02EKPDV1FS000000VS5489B2VU47K6LH",
+      "club": "vfr",
+      "label": "U17",
+      "date": "2027-01-17",
+      "time": "13:00",
+      "homeTeam": "VfR Heilbronn 96/18 I",
+      "awayTeam": "SGV Heilbronn-Freiberg Fußball I",
+      "locationType": "home",
+      "opponent": "SGV Heilbronn-Freiberg Fußball I",
+      "venue": "Frankenstadion",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "link_fehlt",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550023814",
+      "competitionType": "FS"
+    },
+    {
       "id": "fd-5c5b8b81b8b999bc9d83",
       "teamId": "u19",
       "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
@@ -964,6 +987,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550006444",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-38a83aa947a8c3b31ae3",
+      "teamId": "u12",
+      "externalTeamId": "02B1JNO7AO000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U12",
+      "date": "2027-02-06",
+      "time": "10:00",
+      "homeTeam": "VfR Heilbronn 96/18 II",
+      "awayTeam": "FSV Waiblingen II",
+      "locationType": "home",
+      "opponent": "FSV Waiblingen II",
+      "venue": "Frankenstadion",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "link_fehlt",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550032122",
       "competitionType": "FS"
     },
     {
@@ -1563,6 +1609,29 @@
       "status": "angesetzt",
       "gameNo": "390013075",
       "competitionType": "ME"
+    },
+    {
+      "id": "fd-b26fe5916fafa8bb9b71",
+      "teamId": "u12",
+      "externalTeamId": "02B1JNO7AO000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U12",
+      "date": "2027-03-07",
+      "time": "10:00",
+      "homeTeam": "VfR Heilbronn 96/18 II",
+      "awayTeam": "SV Fellbach II",
+      "locationType": "home",
+      "opponent": "SV Fellbach II",
+      "venue": "Frankenstadion",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "link_fehlt",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550032121",
+      "competitionType": "FS"
     },
     {
       "id": "fd-c5accd48cf2936c8f198",
@@ -2324,7 +2393,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "350838086",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-287996feb9449ba76098",
@@ -2570,10 +2640,11 @@
     "sgv: Detail-Link für 3 von 5 Heimspielen gefunden",
     "vh: Detail-Link für 1 von 7 Heimspielen gefunden",
     "u19: Detail-Link für 3 von 6 Heimspielen gefunden",
-    "u17: Detail-Link für 2 von 4 Heimspielen gefunden",
+    "u17: Detail-Link für 2 von 5 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 2 Heimspielen gefunden",
     "u15: Detail-Link für 3 von 4 Heimspielen gefunden",
     "u14: Detail-Link für 2 von 3 Heimspielen gefunden",
+    "u12: Detail-Link für 0 von 2 Heimspielen gefunden",
     "Altbestand beibehalten: u13 2026-11-21 09:30 VfR Heilbronn 96/18 I - SSV Reutlingen 1905 Fußball",
     "Altbestand beibehalten: u15 2026-11-21 13:00 FC Esslingen - VfR Heilbronn 96/18",
     "Altbestand beibehalten: sgv 2026-11-21 14:00 KSV Hessen Kassel - SGV Heilbronn-Freiberg",
@@ -2603,6 +2674,7 @@
     "Altbestand beibehalten: u14 2027-04-10 15:00 SGV Heilbronn-Freiberg Fußball II - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u15 2027-04-10 15:00 1. FC Heidenheim 1846 - VfR Heilbronn 96/18",
     "Altbestand beibehalten: u14 2027-04-17 15:30 VfR Heilbronn 96/18 II - VfR Aalen",
+    "Altbestand beibehalten: u17 2027-04-18 10:30 SGM VfL Winterbach/SV Remshalden I - VfR Heilbronn 96/18 I",
     "Altbestand beibehalten: sgv 2027-04-24 14:00 SG Barockstadt Fulda-Lehnerz - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
@@ -2612,6 +2684,6 @@
     "Altbestand beibehalten: vh 2027-05-02 15:00 VfR Heilbronn - FC Union Heilbronn",
     "Altbestand beibehalten: u19 2027-05-09 16:00 VfR Heilbronn 96/18 - SG Sonnenhof Großaspach",
     "Altbestand beibehalten: u19 2027-05-16 14:00 TSG Balingen Fußball - VfR Heilbronn 96/18",
-    "Keine Platzinformation für 7 Heimspiele: u13 2026-12-06 10:30, vh 2027-02-05 19:30, vh 2027-03-14 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, u14 2027-04-17 15:30, u17 2027-04-25 11:00"
+    "Keine Platzinformation für 10 Heimspiele: u13 2026-12-06 10:30, u17 2027-01-17 13:00, vh 2027-02-05 19:30, u12 2027-02-06 10:00, u12 2027-03-07 10:00, vh 2027-03-14 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, u14 2027-04-17 15:30, u17 2027-04-25 11:00"
   ]
 }
