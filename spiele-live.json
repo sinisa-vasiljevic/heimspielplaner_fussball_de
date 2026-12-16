@@ -1,10 +1,10 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-16T06:09:55.786368+00:00",
+  "updatedAt": "2026-12-16T07:08:31.158010+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
-    "vh": 14,
+    "vh": 15,
     "u19": 16,
     "u17": 13,
     "u16": 13,
@@ -15,9 +15,9 @@
     "u11": 0
   },
   "detailCounts": {
-    "homeGames": 50,
+    "homeGames": 51,
     "homeGamesWithPitch": 44,
-    "homeGamesWithoutPitch": 6
+    "homeGamesWithoutPitch": 7
   },
   "games": [
     {
@@ -941,6 +941,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390005181",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-1c7d45f75d277721f33f",
+      "teamId": "vh",
+      "externalTeamId": "023SF66GL8000000VS548984VU2AAOK0",
+      "club": "vfr",
+      "label": "Herren",
+      "date": "2027-02-05",
+      "time": "19:30",
+      "homeTeam": "VfR Heilbronn",
+      "awayTeam": "FC Marbach",
+      "locationType": "home",
+      "opponent": "FC Marbach",
+      "venue": "Frankenstadion",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "link_fehlt",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550006444",
       "competitionType": "FS"
     },
     {
@@ -2419,7 +2442,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "350181247",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-65718f7b47b35582bb36",
@@ -2544,7 +2568,7 @@
   ],
   "warnings": [
     "sgv: Detail-Link für 3 von 5 Heimspielen gefunden",
-    "vh: Detail-Link für 1 von 6 Heimspielen gefunden",
+    "vh: Detail-Link für 1 von 7 Heimspielen gefunden",
     "u19: Detail-Link für 3 von 6 Heimspielen gefunden",
     "u17: Detail-Link für 2 von 4 Heimspielen gefunden",
     "u16: Detail-Link für 0 von 2 Heimspielen gefunden",
@@ -2582,11 +2606,12 @@
     "Altbestand beibehalten: sgv 2027-04-24 14:00 SG Barockstadt Fulda-Lehnerz - SGV Heilbronn-Freiberg",
     "Altbestand beibehalten: u16 2027-04-25 10:30 SGM VfR Gommersdorf/Mittleres Jagsttal I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u17 2027-04-25 11:00 VfR Heilbronn 96/18 I - SGV Heilbronn-Freiberg Fußball II",
+    "Altbestand beibehalten: vh 2027-04-25 15:30 SV Leonberg/Eltingen - VfR Heilbronn",
     "Altbestand beibehalten: u19 2027-04-25 16:00 VfR Heilbronn 96/18 - Offenburger FV",
     "Altbestand beibehalten: u19 2027-05-02 14:00 TuS Ergenzingen - VfR Heilbronn 96/18",
     "Altbestand beibehalten: vh 2027-05-02 15:00 VfR Heilbronn - FC Union Heilbronn",
     "Altbestand beibehalten: u19 2027-05-09 16:00 VfR Heilbronn 96/18 - SG Sonnenhof Großaspach",
     "Altbestand beibehalten: u19 2027-05-16 14:00 TSG Balingen Fußball - VfR Heilbronn 96/18",
-    "Keine Platzinformation für 6 Heimspiele: u13 2026-12-06 10:30, vh 2027-03-14 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, u14 2027-04-17 15:30, u17 2027-04-25 11:00"
+    "Keine Platzinformation für 7 Heimspiele: u13 2026-12-06 10:30, vh 2027-02-05 19:30, vh 2027-03-14 15:00, u16 2027-04-04 10:30, u17 2027-04-11 11:00, u14 2027-04-17 15:30, u17 2027-04-25 11:00"
   ]
 }
