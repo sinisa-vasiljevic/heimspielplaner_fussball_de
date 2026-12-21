@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-21T10:10:12.074205+00:00",
+  "updatedAt": "2026-12-21T11:10:13.227924+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -668,6 +668,29 @@
       "competitionType": "FS"
     },
     {
+      "id": "fd-5c5b8b81b8b999bc9d83",
+      "teamId": "u19",
+      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
+      "club": "vfr",
+      "label": "U19",
+      "date": "2027-01-16",
+      "time": "13:00",
+      "homeTeam": "FV Löchgau",
+      "awayTeam": "VfR Heilbronn 96/18",
+      "locationType": "away",
+      "opponent": "FV Löchgau",
+      "venue": "FV Löchgau",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/fv-loechgau-vfr-heilbronn-96-18/-/spiel/032NTMJ8B4000000VS5489BUVT7T9F23",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550018567",
+      "competitionType": "FS"
+    },
+    {
       "id": "fd-07a0fbe9a439cca9f5e2",
       "teamId": "u15",
       "externalTeamId": "02B1JLKKD4000000VS5489B2VS0NK514",
@@ -711,29 +734,6 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550023814",
-      "competitionType": "FS"
-    },
-    {
-      "id": "fd-5c5b8b81b8b999bc9d83",
-      "teamId": "u19",
-      "externalTeamId": "027KSOGTMK000000VS5489B2VVDR0U48",
-      "club": "vfr",
-      "label": "U19",
-      "date": "2027-01-17",
-      "time": "13:00",
-      "homeTeam": "FV Löchgau",
-      "awayTeam": "VfR Heilbronn 96/18",
-      "locationType": "away",
-      "opponent": "FV Löchgau",
-      "venue": "FV Löchgau",
-      "pitch": "",
-      "surface": "unbekannt",
-      "venueDetail": "",
-      "detailUrl": "https://www.fussball.de/spiel/fv-loechgau-vfr-heilbronn-96-18/-/spiel/032NTMJ8B4000000VS5489BUVT7T9F23",
-      "detailStatus": "nicht_erforderlich",
-      "source": "FUSSBALL.DE",
-      "status": "angesetzt",
-      "gameNo": "550018567",
       "competitionType": "FS"
     },
     {
