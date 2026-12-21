@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-21T11:10:13.227924+00:00",
+  "updatedAt": "2026-12-21T12:14:49.701616+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -674,7 +674,7 @@
       "club": "vfr",
       "label": "U19",
       "date": "2027-01-16",
-      "time": "13:00",
+      "time": "15:00",
       "homeTeam": "FV Löchgau",
       "awayTeam": "VfR Heilbronn 96/18",
       "locationType": "away",
