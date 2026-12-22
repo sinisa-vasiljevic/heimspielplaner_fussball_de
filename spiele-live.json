@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-22T09:19:45.248754+00:00",
+  "updatedAt": "2026-12-22T10:10:17.520768+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -10,7 +10,7 @@
     "u16": 12,
     "u15": 15,
     "u14": 17,
-    "u13": 6,
+    "u13": 7,
     "u12": 3,
     "u11": 0
   },
@@ -1516,6 +1516,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550017133",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-cd8543a90a45edcbe0e7",
+      "teamId": "u13",
+      "externalTeamId": "02B1JNESM0000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U13",
+      "date": "2027-02-28",
+      "time": "14:00",
+      "homeTeam": "MTV 1846 Ludwigsburg I",
+      "awayTeam": "VfR Heilbronn 96/18 I",
+      "locationType": "away",
+      "opponent": "MTV 1846 Ludwigsburg I",
+      "venue": "MTV 1846 Ludwigsburg I",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550073278",
       "competitionType": "FS"
     },
     {
