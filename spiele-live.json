@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-23T12:10:16.160691+00:00",
+  "updatedAt": "2026-12-23T13:10:15.088301+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -10,7 +10,7 @@
     "u16": 12,
     "u15": 16,
     "u14": 17,
-    "u13": 7,
+    "u13": 8,
     "u12": 3,
     "u11": 0
   },
@@ -1217,6 +1217,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550034646",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-aa5e6a477e4ffd56b4fb",
+      "teamId": "u13",
+      "externalTeamId": "02B1JNESM0000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U13",
+      "date": "2027-02-20",
+      "time": "11:00",
+      "homeTeam": "SGV Heilbronn-Freiberg Fußball I",
+      "awayTeam": "VfR Heilbronn 96/18 I",
+      "locationType": "away",
+      "opponent": "SGV Heilbronn-Freiberg Fußball I",
+      "venue": "SGV Heilbronn-Freiberg Fußball I",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/sgv-heilbronn-freiberg-fussball-i-vfr-heilbronn-96-18-i/-/spiel/0333GEVVTC000000VS5489BUVVI69V28",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550035091",
       "competitionType": "FS"
     },
     {
