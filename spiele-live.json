@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-23T15:10:12.146503+00:00",
+  "updatedAt": "2026-12-23T16:10:54.118810+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -10,7 +10,7 @@
     "u16": 12,
     "u15": 16,
     "u14": 17,
-    "u13": 8,
+    "u13": 9,
     "u12": 3,
     "u11": 0
   },
@@ -1608,6 +1608,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "520059018",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-ede68d4ac021ef412dd3",
+      "teamId": "u13",
+      "externalTeamId": "02B1JNESM0000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U13",
+      "date": "2027-03-06",
+      "time": "11:00",
+      "homeTeam": "TSV Amicitia Viernheim",
+      "awayTeam": "VfR Heilbronn 96/18 I",
+      "locationType": "away",
+      "opponent": "TSV Amicitia Viernheim",
+      "venue": "TSV Amicitia Viernheim",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/tsv-amicitia-viernheim-vfr-heilbronn-96-18-i/-/spiel/0333HMG4MK000000VS5489BUVVI69V28",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "520020149",
       "competitionType": "FS"
     },
     {
