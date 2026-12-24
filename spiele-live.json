@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-24T00:10:14.474460+00:00",
+  "updatedAt": "2026-12-24T01:09:57.483474+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -10,7 +10,7 @@
     "u16": 12,
     "u15": 16,
     "u14": 17,
-    "u13": 9,
+    "u13": 10,
     "u12": 3,
     "u11": 0
   },
@@ -1125,6 +1125,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390004065",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-d1abb1bae269c7e6d6f5",
+      "teamId": "u13",
+      "externalTeamId": "02B1JNESM0000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U13",
+      "date": "2027-02-13",
+      "time": "10:00",
+      "homeTeam": "VfL Herrenberg U13",
+      "awayTeam": "VfR Heilbronn 96/18 I",
+      "locationType": "away",
+      "opponent": "VfL Herrenberg U13",
+      "venue": "VfL Herrenberg U13",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "https://www.fussball.de/spiel/vfl-herrenberg-u13-vfr-heilbronn-96-18-i/-/spiel/0333LPHBPK000000VS5489BTVUE3G84H",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550088270",
       "competitionType": "FS"
     },
     {
