@@ -1,13 +1,13 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-30T10:10:17.731165+00:00",
+  "updatedAt": "2026-12-30T11:10:32.008958+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
     "vh": 15,
     "u19": 16,
     "u17": 14,
-    "u16": 12,
+    "u16": 13,
     "u15": 16,
     "u14": 17,
     "u13": 10,
@@ -872,6 +872,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550031073",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-f8078038ecdecd214cd7",
+      "teamId": "u16",
+      "externalTeamId": "02IGCLELL8000000VS5489B1VUG7QVAU",
+      "club": "vfr",
+      "label": "U16",
+      "date": "2027-01-24",
+      "time": "14:00",
+      "homeTeam": "TSG Heilbronn",
+      "awayTeam": "VfR Heilbronn 96/18 II",
+      "locationType": "away",
+      "opponent": "TSG Heilbronn",
+      "venue": "TSG Heilbronn",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "550021112",
       "competitionType": "FS"
     },
     {
@@ -1861,7 +1884,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550023636",
-      "competitionType": "FS"
+      "competitionType": "FS",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-9534fc1b3ce08cf6c3b4",
@@ -2790,6 +2814,7 @@
     "Altbestand beibehalten: u14 2026-12-06 14:00 Spvgg Cannstatt IV - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2026-12-06 14:00 SV Germania Bietigheim - VfR Heilbronn",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
+    "Altbestand beibehalten: u16 2027-03-14 11:00 TSG Hofherrnweiler-Unterromb. I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u15 2027-03-20 12:00 Karlsruher SC - VfR Heilbronn 96/18",
     "Altbestand beibehalten: u16 2027-03-21 10:30 TSG Öhringen - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u15 2027-04-03 15:00 VfR Heilbronn 96/18 - SG HD-Kirchheim",
