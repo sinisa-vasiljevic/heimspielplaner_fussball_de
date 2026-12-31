@@ -1,6 +1,6 @@
 {
   "schema": 5,
-  "updatedAt": "2026-12-31T12:11:55.542355+00:00",
+  "updatedAt": "2026-12-31T13:10:13.778285+00:00",
   "source": "FUSSBALL.DE",
   "counts": {
     "sgv": 14,
@@ -8,7 +8,7 @@
     "u19": 16,
     "u17": 14,
     "u16": 15,
-    "u15": 17,
+    "u15": 18,
     "u14": 17,
     "u13": 10,
     "u12": 3,
@@ -757,6 +757,29 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "550015418",
+      "competitionType": "FS"
+    },
+    {
+      "id": "fd-665b11c6baaaa45443b5",
+      "teamId": "u15",
+      "externalTeamId": "02B1JLKKD4000000VS5489B2VS0NK514",
+      "club": "vfr",
+      "label": "U15",
+      "date": "2027-01-23",
+      "time": "13:00",
+      "homeTeam": "VfB Bretten",
+      "awayTeam": "VfR Heilbronn 96/18 I",
+      "locationType": "away",
+      "opponent": "VfB Bretten",
+      "venue": "VfB Bretten",
+      "pitch": "",
+      "surface": "unbekannt",
+      "venueDetail": "",
+      "detailUrl": "",
+      "detailStatus": "nicht_erforderlich",
+      "source": "FUSSBALL.DE",
+      "status": "angesetzt",
+      "gameNo": "520016213",
       "competitionType": "FS"
     },
     {
@@ -1792,7 +1815,8 @@
       "source": "FUSSBALL.DE",
       "status": "angesetzt",
       "gameNo": "390013075",
-      "competitionType": "ME"
+      "competitionType": "ME",
+      "retainedFromPreviousRun": true
     },
     {
       "id": "fd-b26fe5916fafa8bb9b71",
@@ -2886,6 +2910,7 @@
     "Altbestand beibehalten: u14 2026-12-06 14:00 Spvgg Cannstatt IV - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: vh 2026-12-06 14:00 SV Germania Bietigheim - VfR Heilbronn",
     "Altbestand beibehalten: u17 2026-12-13 14:00 VfR Mannheim - VfR Heilbronn 96/18 I",
+    "Altbestand beibehalten: u15 2027-03-06 14:00 SSV Reutlingen 1905 Fußball - VfR Heilbronn 96/18",
     "Altbestand beibehalten: u16 2027-03-07 10:30 SGM Hausen Unteres Zabergäu I - VfR Heilbronn 96/18 II",
     "Altbestand beibehalten: u15 2027-03-13 15:00 VfR Heilbronn 96/18 - SC Pfullendorf",
     "Altbestand beibehalten: u16 2027-03-14 11:00 TSG Hofherrnweiler-Unterromb. I - VfR Heilbronn 96/18 II",
